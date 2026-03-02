@@ -1,0 +1,1 @@
+# Efi-for-dell-latitude-7480-Hackingtosh-Sequoia-Skylake
